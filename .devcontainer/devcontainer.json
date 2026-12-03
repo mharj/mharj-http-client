@@ -1,10 +1,10 @@
 {
   "name": "mharj-http-client",
-  "image": "mcr.microsoft.com/devcontainers/typescript-node:4-24-trixie",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:24",
   "features": {
     "ghcr.io/devcontainers-extra/features/pnpm:2": {}
   },
-  "postCreateCommand": "pnmp install",
+  "postCreateCommand": "pnpm install",
   "customizations": {
     "vscode": {
       "extensions": ["esbenp.prettier-vscode", "biomejs.biome", "eamodio.gitlens"]
